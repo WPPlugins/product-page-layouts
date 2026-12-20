@@ -1,0 +1,906 @@
+# Copyright (C) 2026 Dot Tech Solution
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T23:49:40+00:00\n"
+"Project-Id-Version: Product Page Layouts for WooCommerce 0.4.0\n"
+"X-Domain: product-page-layouts\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: product-page-layouts.php:3
+msgid "Product Page Layouts for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: product-page-layouts.php:9
+msgid "https://dottechsolution.com.pk/"
+msgstr ""
+
+#. Description of the plugin
+#: product-page-layouts.php:4
+msgid "Redesign WooCommerce product pages with full-width, high-converting layouts that work on any theme. Reversible and server-rendered."
+msgstr ""
+
+#. Author of the plugin
+#: product-page-layouts.php:10
+msgid "Dot Tech Solution"
+msgstr ""
+
+#: includes/Admin.php:18
+msgid "Product Pages"
+msgstr ""
+
+#: includes/Admin.php:56
+#: includes/Admin.php:391
+#: includes/Admin.php:457
+#: includes/Admin.php:617
+msgid "Permission denied."
+msgstr ""
+
+#: includes/Admin.php:60
+msgid "A newer data version exists; settings are read-only."
+msgstr ""
+
+#: includes/Admin.php:66
+msgid "Settings changed in another session. Reload and try again."
+msgstr ""
+
+#: includes/Admin.php:69
+msgid "Choose a product you can edit."
+msgstr ""
+
+#: includes/Admin.php:73
+msgid "Type DELETE to confirm removal of plugin settings."
+msgstr ""
+
+#: includes/Admin.php:111
+msgid "Invalid scope or layout."
+msgstr ""
+
+#: includes/Admin.php:116
+msgid "Check the selected or excluded product IDs."
+msgstr ""
+
+#: includes/Admin.php:119
+msgid "A single product cannot exclude itself."
+msgstr ""
+
+#: includes/Admin.php:122
+msgid "Confirm that the global rule affects current and future products."
+msgstr ""
+
+#: includes/Admin.php:125
+msgid "This product type, or a product owned by a page builder, cannot use a layout. No rule was published."
+msgstr ""
+
+#: includes/Admin.php:130
+msgid "Selected rules overlap at the same priority. Choose a distinct priority or remove the older rule."
+msgstr ""
+
+#: includes/Admin.php:178
+msgid "Choose a valid media attachment you can edit."
+msgstr ""
+
+#: includes/Admin.php:182
+msgid "Use an MP4 video and an image poster."
+msgstr ""
+
+#: includes/Admin.php:188
+msgid "Each feature image must be an existing image attachment you can edit."
+msgstr ""
+
+#: includes/Admin.php:197
+msgid "Unknown action."
+msgstr ""
+
+#: includes/Admin.php:201
+msgid "Settings could not be saved."
+msgstr ""
+
+#: includes/Admin.php:224
+msgid "Safe mode"
+msgstr ""
+
+#: includes/Admin.php:224
+msgid "Unsupported product type or builder-owned page"
+msgstr ""
+
+#: includes/Admin.php:224
+msgid "Explicit original override"
+msgstr ""
+
+#: includes/Admin.php:224
+msgid "No matching rule"
+msgstr ""
+
+#: includes/Admin.php:224
+msgid "Single product"
+msgstr ""
+
+#: includes/Admin.php:224
+#: includes/Admin.php:534
+msgid "Selected products"
+msgstr ""
+
+#: includes/Admin.php:224
+msgid "Global default"
+msgstr ""
+
+#: includes/Admin.php:230
+msgid "Full-Width Conversion Hero"
+msgstr ""
+
+#: includes/Admin.php:230
+msgid "Banner hero, trust strip, benefit cards, full-width sections."
+msgstr ""
+
+#: includes/Admin.php:231
+msgid "Sticky Buy-Box Split"
+msgstr ""
+
+#: includes/Admin.php:231
+msgid "Tall stacked gallery with a sticky price and buy card."
+msgstr ""
+
+#: includes/Admin.php:232
+msgid "Digital / SaaS Launch Page"
+msgstr ""
+
+#: includes/Admin.php:232
+msgid "Showcase header, spec grid, demo band and FAQ."
+msgstr ""
+
+#: includes/Admin.php:233
+msgid "Editorial Lookbook"
+msgstr ""
+
+#: includes/Admin.php:233
+msgid "Edge-to-edge imagery, elevated type, collapsible details."
+msgstr ""
+
+#: includes/Admin.php:234
+msgid "Express Deal Checkout"
+msgstr ""
+
+#: includes/Admin.php:234
+msgid "Compact above-the-fold layout with proof and guarantee bar."
+msgstr ""
+
+#: includes/Admin.php:235
+msgid "Tech Spec Sheet"
+msgstr ""
+
+#: includes/Admin.php:235
+msgid "Spec-sheet layout with in-page navigation."
+msgstr ""
+
+#: includes/Admin.php:236
+msgid "Beauty Routine"
+msgstr ""
+
+#: includes/Admin.php:236
+msgid "Centered stack with a step-by-step routine."
+msgstr ""
+
+#: includes/Admin.php:237
+msgid "Home & Living Mosaic"
+msgstr ""
+
+#: includes/Admin.php:237
+msgid "Photo mosaic with materials and dimensions."
+msgstr ""
+
+#: includes/Admin.php:238
+msgid "Subscription & Box"
+msgstr ""
+
+#: includes/Admin.php:238
+msgid "Delivery cadence, what is inside and a skip or cancel bar."
+msgstr ""
+
+#: includes/Admin.php:239
+msgid "B2B Wholesale / Bulk"
+msgstr ""
+
+#: includes/Admin.php:239
+msgid "Volume pricing table, MOQ strip and a bulk inquiry band."
+msgstr ""
+
+#: includes/Admin.php:240
+msgid "Food & Beverage DTC"
+msgstr ""
+
+#: includes/Admin.php:240
+msgid "Flavour bars, ingredients and nutrition, serving tips."
+msgstr ""
+
+#: includes/Admin.php:241
+msgid "Fitness & Supplement"
+msgstr ""
+
+#: includes/Admin.php:241
+msgid "Dark hero, serving highlights, benefit cards and a bundle strip."
+msgstr ""
+
+#: includes/Admin.php:327
+msgid "Watch on YouTube"
+msgstr ""
+
+#: includes/Admin.php:362
+msgid "Got it, hide this"
+msgstr ""
+
+#: includes/Admin.php:362
+msgid "You can reopen it anytime from the link under the title."
+msgstr ""
+
+#: includes/Admin.php:368
+msgid "Quick Start"
+msgstr ""
+
+#: includes/Admin.php:370
+msgid "1. Pick a layout."
+msgstr ""
+
+#: includes/Admin.php:370
+msgid "Choose one of the layouts below."
+msgstr ""
+
+#: includes/Admin.php:371
+msgid "2. Preview on a real product."
+msgstr ""
+
+#: includes/Admin.php:371
+msgid "The preview uses your own product, with purchases switched off."
+msgstr ""
+
+#: includes/Admin.php:372
+msgid "3. Publish."
+msgstr ""
+
+#: includes/Admin.php:372
+msgid "Apply it to one product first. Use original page undoes it in one click."
+msgstr ""
+
+#: includes/Admin.php:382
+msgid "Play the tutorial"
+msgstr ""
+
+#: includes/Admin.php:383
+msgid "Poster for the Product Page Layouts tutorial video"
+msgstr ""
+
+#: includes/Admin.php:424
+msgid "Upgrade and feedback"
+msgstr ""
+
+#: includes/Admin.php:427
+#: includes/Admin.php:436
+#: includes/Admin.php:528
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/Admin.php:429
+msgid "9 Pro full-page layouts: Lookbook, Express Deal, Spec Sheet, Beauty, Home, Subscription, Wholesale, Food and Fitness."
+msgstr ""
+
+#: includes/Admin.php:430
+msgid "Pro conversion sections: tier pricing, flavour bars, serving facts, size, care and more."
+msgstr ""
+
+#: includes/Admin.php:431
+msgid "Advanced rules by category, tag, stock and sale."
+msgstr ""
+
+#: includes/Admin.php:432
+msgid "Reusable brand presets."
+msgstr ""
+
+#: includes/Admin.php:435
+#: includes/Admin.php:528
+msgid "Try 7 days free"
+msgstr ""
+
+#: includes/Admin.php:438
+msgid "Every Pro layout is shown below as a static preview."
+msgstr ""
+
+#: includes/Admin.php:444
+#: includes/Admin.php:446
+msgid "Write a review"
+msgstr ""
+
+#: includes/Admin.php:445
+msgid "Enjoying the plugin? An honest review on WordPress.org helps other store owners find it. It is entirely optional."
+msgstr ""
+
+#: includes/Admin.php:446
+msgid "Not now"
+msgstr ""
+
+#: includes/Admin.php:449
+msgid "Write a review on WordPress.org"
+msgstr ""
+
+#: includes/Admin.php:494
+msgid "Product Page Layouts"
+msgstr ""
+
+#: includes/Admin.php:495
+msgid "Pick a product, pick a layout, preview it, apply it. Works with any WooCommerce theme."
+msgstr ""
+
+#: includes/Admin.php:496
+msgid "Settings saved. Purge any page cache and verify the live product before sending traffic."
+msgstr ""
+
+#: includes/Admin.php:500
+msgid "Product Pages sections"
+msgstr ""
+
+#: includes/Admin.php:500
+msgid "Layouts"
+msgstr ""
+
+#: includes/Admin.php:500
+msgid "Rules"
+msgstr ""
+
+#: includes/Admin.php:500
+msgid "Health"
+msgstr ""
+
+#: includes/Admin.php:500
+#: includes/Admin.php:595
+msgid "Help"
+msgstr ""
+
+#: includes/Admin.php:502
+msgid "1. Product"
+msgstr ""
+
+#: includes/Admin.php:503
+msgid "Search published products"
+msgstr ""
+
+#: includes/Admin.php:503
+msgid "Search products"
+msgstr ""
+
+#: includes/Admin.php:503
+msgid "Search"
+msgstr ""
+
+#: includes/Admin.php:504
+#: includes/Admin.php:573
+msgid "Product"
+msgstr ""
+
+#: includes/Admin.php:507
+msgid "Choose"
+msgstr ""
+
+#: includes/Admin.php:508
+msgid "Previous results"
+msgstr ""
+
+#: includes/Admin.php:509
+msgid "Next results"
+msgstr ""
+
+#: includes/Admin.php:510
+msgid "Create or select a published WooCommerce product first."
+msgstr ""
+
+#: includes/Admin.php:511
+msgid "2. Layout"
+msgstr ""
+
+#: includes/Admin.php:512
+msgid "This product type, or a page-builder page, keeps the native layout."
+msgstr ""
+
+#: includes/Admin.php:516
+#: includes/Admin.php:518
+#: includes/Admin.php:526
+msgid "Pro"
+msgstr ""
+
+#: includes/Admin.php:522
+msgid "Desktop"
+msgstr ""
+
+#: includes/Admin.php:522
+msgid "Tablet"
+msgstr ""
+
+#: includes/Admin.php:522
+msgid "Mobile"
+msgstr ""
+
+#: includes/Admin.php:522
+msgid "Compare original"
+msgstr ""
+
+#: includes/Admin.php:523
+msgid "Read-only product layout preview"
+msgstr ""
+
+#: includes/Admin.php:527
+msgid "Static preview of a demo product. Install Pro to preview this layout on your own product and publish it."
+msgstr ""
+
+#: includes/Admin.php:530
+msgid "3. Apply"
+msgstr ""
+
+#: includes/Admin.php:533
+msgid "Template"
+msgstr ""
+
+#: includes/Admin.php:534
+msgid "Apply to"
+msgstr ""
+
+#: includes/Admin.php:534
+msgid "This product only"
+msgstr ""
+
+#: includes/Admin.php:534
+msgid "All current and future products"
+msgstr ""
+
+#: includes/Admin.php:536
+msgid "More options: selected products, exclusions, priority"
+msgstr ""
+
+#: includes/Admin.php:537
+msgid "Selected product IDs (comma-separated)"
+msgstr ""
+
+#: includes/Admin.php:538
+msgid "Exclude product IDs from this rule"
+msgstr ""
+
+#: includes/Admin.php:539
+msgid "Priority within scope"
+msgstr ""
+
+#: includes/Admin.php:540
+msgid "Confirm global applies to current and future eligible products"
+msgstr ""
+
+#: includes/Admin.php:542
+msgid "Publishing activates the rules. Explicit original overrides still win except when directly redesigning that product."
+msgstr ""
+
+#: includes/Admin.php:543
+msgid "Publish layout"
+msgstr ""
+
+#: includes/Admin.php:544
+msgid "Open live product page"
+msgstr ""
+
+#: includes/Admin.php:545
+msgid "Use original page (one-click revert)"
+msgstr ""
+
+#: includes/Admin.php:545
+msgid "Remove original override"
+msgstr ""
+
+#: includes/Admin.php:546
+msgid "Customize content (optional)"
+msgstr ""
+
+#: includes/Admin.php:547
+msgid "Use only verified product facts. Save a private draft to refresh the preview; publish to apply it. Facts are never copied to other products."
+msgstr ""
+
+#: includes/Admin.php:550
+msgid "Accent color"
+msgstr ""
+
+#: includes/Admin.php:550
+msgid "Low contrast on white. Choose a darker accent."
+msgstr ""
+
+#: includes/Admin.php:551
+msgid "Density"
+msgstr ""
+
+#: includes/Admin.php:551
+msgid "Comfortable"
+msgstr ""
+
+#: includes/Admin.php:551
+msgid "Compact"
+msgstr ""
+
+#: includes/Admin.php:552
+msgid "Button shape"
+msgstr ""
+
+#: includes/Admin.php:552
+msgid "Rounded"
+msgstr ""
+
+#: includes/Admin.php:552
+msgid "Square"
+msgstr ""
+
+#: includes/Admin.php:553
+msgid "Badge text"
+msgstr ""
+
+#: includes/Admin.php:554
+msgid "Guarantee line"
+msgstr ""
+
+#: includes/Admin.php:555
+msgid "Shipping line"
+msgstr ""
+
+#: includes/Admin.php:556
+msgid "Benefit line"
+msgstr ""
+
+#: includes/Admin.php:556
+msgid "Trust strip (one short factual item per line)"
+msgstr ""
+
+#: includes/Admin.php:556
+msgid "Features (one factual item per line, optional | image attachment ID)"
+msgstr ""
+
+#: includes/Admin.php:556
+msgid "Details (one per line; optional label | value)"
+msgstr ""
+
+#: includes/Admin.php:556
+msgid "FAQ (one question | answer per line)"
+msgstr ""
+
+#: includes/Admin.php:556
+msgid "Video transcript (optional)"
+msgstr ""
+
+#: includes/Admin.php:557
+msgid "MP4 attachment ID (optional)"
+msgstr ""
+
+#: includes/Admin.php:558
+msgid "Poster image attachment ID (optional)"
+msgstr ""
+
+#: includes/Admin.php:559
+msgid "Hide related products in this layout"
+msgstr ""
+
+#: includes/Admin.php:560
+msgid "Hide the reviews tab in this layout"
+msgstr ""
+
+#: includes/Admin.php:561
+msgid "Save draft and refresh preview"
+msgstr ""
+
+#: includes/Admin.php:565
+msgid "Rules and history"
+msgstr ""
+
+#: includes/Admin.php:566
+msgid "Winning template:"
+msgstr ""
+
+#: includes/Admin.php:566
+#: includes/Admin.php:575
+#: includes/Admin.php:612
+msgid "Original page"
+msgstr ""
+
+#: includes/Admin.php:567
+msgid "Matching rule IDs:"
+msgstr ""
+
+#: includes/Admin.php:568
+msgid "Rule"
+msgstr ""
+
+#: includes/Admin.php:568
+msgid "Scope / products"
+msgstr ""
+
+#: includes/Admin.php:568
+msgid "Priority"
+msgstr ""
+
+#: includes/Admin.php:568
+msgid "Action"
+msgstr ""
+
+#: includes/Admin.php:569
+msgid "Exclusions:"
+msgstr ""
+
+#: includes/Admin.php:569
+msgid "Remove rule"
+msgstr ""
+
+#: includes/Admin.php:571
+msgid "Effective layout for current product search results"
+msgstr ""
+
+#. translators: %d: number of published products.
+#: includes/Admin.php:572
+#, php-format
+msgid "Global rules can reach %d published products before eligibility, exclusions and overrides."
+msgstr ""
+
+#: includes/Admin.php:573
+msgid "Effective template"
+msgstr ""
+
+#: includes/Admin.php:573
+msgid "Winning rule"
+msgstr ""
+
+#: includes/Admin.php:577
+msgid "Original overrides:"
+msgstr ""
+
+#: includes/Admin.php:578
+msgid "Undo last settings change"
+msgstr ""
+
+#: includes/Admin.php:581
+msgid "Compatibility and safe mode"
+msgstr ""
+
+#: includes/Admin.php:583
+msgid "Block theme: layouts replace the product template body and keep your header and footer"
+msgstr ""
+
+#: includes/Admin.php:583
+msgid "Classic theme: layouts use a full-width canvas between your header and footer"
+msgstr ""
+
+#: includes/Admin.php:583
+msgid "Check a test purchase, the mobile layout and schema on staging after publishing."
+msgstr ""
+
+#: includes/Admin.php:584
+msgid "Safe mode is active; native pages are used."
+msgstr ""
+
+#: includes/Admin.php:584
+msgid "Rules are active for every supported product."
+msgstr ""
+
+#: includes/Admin.php:585
+msgid "Resume assignments"
+msgstr ""
+
+#: includes/Admin.php:585
+msgid "Enable safe mode"
+msgstr ""
+
+#: includes/Admin.php:586
+msgid "After publishing, reverting or pausing, purge your page cache. Check a real purchase, mobile layout and schema on staging. If a builder owns the page, keep the original."
+msgstr ""
+
+#. translators: %s: file format.
+#: includes/Admin.php:587
+#, php-format
+msgid "Export %s"
+msgstr ""
+
+#: includes/Admin.php:590
+msgid "Delete design data after export"
+msgstr ""
+
+#: includes/Admin.php:591
+msgid "Deleting settings restores all native pages and removes only plugin assignments, drafts and supplemental content. Original products and orders are never deleted."
+msgstr ""
+
+#: includes/Admin.php:592
+msgid "Type DELETE to confirm"
+msgstr ""
+
+#: includes/Admin.php:592
+msgid "Delete plugin design data"
+msgstr ""
+
+#: includes/Admin.php:596
+msgid "Watch the tutorial"
+msgstr ""
+
+#: includes/Admin.php:597
+msgid "First redesign"
+msgstr ""
+
+#: includes/Admin.php:597
+msgid "Choose one product, select a template, compare the desktop and mobile preview, save optional factual content, publish to this product only, then verify the native purchase form."
+msgstr ""
+
+#: includes/Admin.php:598
+msgid "Assignments and exceptions"
+msgstr ""
+
+#: includes/Admin.php:598
+msgid "Single overrides selected rules, which override the global default. Higher priority wins within a scope. Exclusions apply to one rule. Use original beats every rule."
+msgstr ""
+
+#: includes/Admin.php:599
+msgid "Restore and export"
+msgstr ""
+
+#: includes/Admin.php:599
+msgid "Use original restores one product. Undo restores the previous settings. Safe mode restores every product. Export before uninstalling; supplemental content is separate from the original product. Purge caches after each change."
+msgstr ""
+
+#: includes/Admin.php:601
+msgid "Support:"
+msgstr ""
+
+#: includes/Admin.php:610
+msgid "Product page layout"
+msgstr ""
+
+#: includes/Admin.php:612
+msgid "Preview, apply or restore a layout"
+msgstr ""
+
+#. translators: %d: discount percentage.
+#: includes/Layouts.php:156
+#, php-format
+msgid "Save %d%% today"
+msgstr ""
+
+#: includes/Layouts.php:158
+#: includes/Layouts.php:191
+msgid "Instant digital download"
+msgstr ""
+
+#. translators: 1: average rating, 2: review count.
+#: includes/Layouts.php:188
+#, php-format
+msgid "Rated %1$s from %2$d review"
+msgid_plural "Rated %1$s from %2$d reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Layouts.php:193
+msgid "Nothing to ship"
+msgstr ""
+
+#: includes/Layouts.php:196
+#: includes/Layouts.php:306
+msgid "In stock"
+msgstr ""
+
+#: includes/Layouts.php:199
+msgid "Choose your options below"
+msgstr ""
+
+#. translators: %s: product SKU.
+#: includes/Layouts.php:203
+#, php-format
+msgid "SKU %s"
+msgstr ""
+
+#: includes/Layouts.php:246
+msgid "Frequently asked questions"
+msgstr ""
+
+#: includes/Layouts.php:257
+#: includes/Layouts.php:447
+msgid "What is included"
+msgstr ""
+
+#: includes/Layouts.php:286
+msgid "Play product video"
+msgstr ""
+
+#: includes/Layouts.php:288
+msgid "Video transcript"
+msgstr ""
+
+#: includes/Layouts.php:305
+msgid "Format"
+msgstr ""
+
+#: includes/Layouts.php:305
+msgid "Digital download"
+msgstr ""
+
+#: includes/Layouts.php:305
+msgid "Digital or service"
+msgstr ""
+
+#: includes/Layouts.php:305
+msgid "Physical product"
+msgstr ""
+
+#: includes/Layouts.php:306
+msgid "Availability"
+msgstr ""
+
+#: includes/Layouts.php:306
+msgid "Out of stock"
+msgstr ""
+
+#: includes/Layouts.php:308
+msgid "Options"
+msgstr ""
+
+#: includes/Layouts.php:311
+msgid "SKU"
+msgstr ""
+
+#: includes/Layouts.php:315
+msgid "Works with"
+msgstr ""
+
+#. translators: 1: rating, 2: count.
+#: includes/Layouts.php:331
+#, php-format
+msgid "Rated %1$s out of 5 from %2$d reviews"
+msgstr ""
+
+#. translators: %d: units left.
+#: includes/Layouts.php:337
+#, php-format
+msgid "Only %d left in stock"
+msgstr ""
+
+#: includes/Layouts.php:385
+msgid "Private preview. Purchases are disabled in the preview frame."
+msgstr ""
+
+#: includes/Layouts.php:425
+msgid "Why shop with confidence"
+msgstr ""
+
+#: includes/Layouts.php:427
+msgid "Why you will love it"
+msgstr ""
+
+#: includes/Layouts.php:429
+msgid "Ready to buy"
+msgstr ""
+
+#: includes/Layouts.php:429
+msgid "Back to purchase options"
+msgstr ""
+
+#: includes/Layouts.php:438
+msgid "Purchase options"
+msgstr ""
+
+#: includes/Layouts.php:468
+msgid "At a glance"
+msgstr ""
+
+#: includes/Layouts.php:469
+msgid "Key features"
+msgstr ""
+
+#: includes/Layouts.php:470
+msgid "See it in action"
+msgstr ""
+
+#: product-page-layouts.php:43
+msgid "Product Page Layouts requires WooCommerce. No product layouts are active."
+msgstr ""
+
+#: blocks/product-layout/block.json
+msgctxt "block title"
+msgid "Product Page Layout"
+msgstr ""

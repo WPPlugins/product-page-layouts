@@ -1,0 +1,15 @@
+{
+  "apiVersion": 3,
+  "name": "product-page-layouts/product-layout",
+  "title": "Product Page Layout",
+  "category": "woocommerce",
+  "textdomain": "product-page-layouts",
+  "supports": {
+    "html": false,
+    "inserter": false
+  },
+  "usesContext": [
+    "postId",
+    "postType"
+  ]
+}

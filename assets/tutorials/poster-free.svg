@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Product Page Layouts: quick tutorial">
+<rect width="1280" height="720" fill="#142f3d"/>
+<rect x="150" y="110" width="980" height="500" rx="26" fill="#153f48" stroke="#16746d" stroke-width="6"/>
+<rect x="150" y="110" width="980" height="70" rx="26" fill="#16746d"/><rect x="150" y="150" width="980" height="30" fill="#16746d"/>
+<circle cx="190" cy="145" r="9" fill="#fff" opacity=".8"/><circle cx="222" cy="145" r="9" fill="#fff" opacity=".6"/><circle cx="254" cy="145" r="9" fill="#fff" opacity=".4"/>
+<rect x="200" y="225" width="330" height="330" rx="18" fill="#bce2df"/>
+<rect x="580" y="235" width="420" height="38" rx="10" fill="#b3c9ce"/><rect x="580" y="293" width="300" height="22" rx="8" fill="#91a9ad"/><rect x="580" y="333" width="360" height="22" rx="8" fill="#91a9ad"/>
+<rect x="580" y="400" width="220" height="58" rx="12" fill="#16746d"/><rect x="820" y="400" width="140" height="58" rx="12" fill="#b3c9ce"/>
+<text x="640" y="660" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#fff" text-anchor="middle">Product Page Layouts: quick tutorial</text>
+<text x="640" y="698" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#bce2df" text-anchor="middle">Pick a layout, preview it, publish</text>
+</svg>
